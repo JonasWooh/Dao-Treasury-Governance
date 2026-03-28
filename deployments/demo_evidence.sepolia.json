@@ -1,0 +1,790 @@
+{
+  "network": {
+    "name": "sepolia",
+    "chainId": 11155111
+  },
+  "contracts": {
+    "CampusInnovationFundToken": "0xCEd46b584d1adC32144fb53B30571bfc3E26Ac0A",
+    "ReputationRegistry": "0xCdcE19D2E9bFDec7A47FEcD77Fb33E10d2D91aa0",
+    "HybridVotesAdapter": "0xB7eA2f70AafB10155b6182f4CFBD5DB7e40B6750",
+    "TimelockController": "0x24bee92d9a67D9D242266B7A771e27f9C783B706",
+    "InnovationGovernor": "0xE520cd271c41aC8EEE57EFdF12D1cC8229113451",
+    "TreasuryOracle": "0x8Cb05908b16057ce83BF7BE906b363BE0f94D1aA",
+    "FundingRegistry": "0x02D01f71a5A33246453673E4d5C8a1A4C43c3508",
+    "AaveWethAdapter": "0x2351A29BBF20Db7cF1266A0AC0AC2dBb25cdE6F8",
+    "InnovationTreasury": "0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6"
+  },
+  "participants": {
+    "funder": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+    "voterA": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+    "voterB": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+    "voterC": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+  },
+  "project": {
+    "name": "Smart Recycling Kiosk",
+    "projectKey": "SMART_RECYCLING_KIOSK",
+    "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+    "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+    "sourceProposalId": "1",
+    "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+    "maxBudgetWeth": "200000000000000000",
+    "milestoneCount": 2,
+    "milestonePayoutsWeth": {
+      "milestone0": "100000000000000000",
+      "milestone1": "100000000000000000"
+    }
+  },
+  "seedState": {
+    "fundTreasury": {
+      "transactionHash": null,
+      "status": "alreadyFunded",
+      "funder": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+      "deltaWeth": "0",
+      "targetTreasuryLiquidWeth": "3000000000000000000"
+    },
+    "selfDelegations": {
+      "voterA": {
+        "transactionHash": null,
+        "status": "alreadySelfDelegated",
+        "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B"
+      },
+      "voterB": {
+        "transactionHash": null,
+        "status": "alreadySelfDelegated",
+        "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04"
+      },
+      "voterC": {
+        "transactionHash": null,
+        "status": "alreadySelfDelegated",
+        "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+      }
+    },
+    "bootstrapMembers": {
+      "description": "Bootstrap Demo Members: register voterA, voterB, and voterC with initial reputation",
+      "initialReputation": "100",
+      "memberAddresses": {
+        "voterA": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+        "voterB": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+        "voterC": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+      },
+      "transactions": {
+        "propose": "b2c70a00a61388211240d9dddc3bc710e846537e7dc31a42011c662477fc6bcf",
+        "votes": {
+          "voterA": "4b26c80c9cd8002d2fcc995222edc47fdefa71c34ed4b7b9797702b8aadf080a",
+          "voterB": "c4980840d93ee541ed4766053136983c88de4b227db61c4ca1e019ec4ee36608",
+          "voterC": "ef08eff52490f0e1b8328d01d0c719ab506fed32f813b04c658a32f0d5617070"
+        },
+        "queue": "f957c12cfbe0b81cf1598a74e5a304b41403a04f0189650e8a52722ace616dc5",
+        "execute": "2032796920965d59aba024f77d4af8d5886c0b495e5794640973545f0b223b4a"
+      },
+      "snapshots": {
+        "proposalCreated": {
+          "blockNumber": 10536393,
+          "transactionHash": "b2c70a00a61388211240d9dddc3bc710e846537e7dc31a42011c662477fc6bcf"
+        },
+        "queued": {
+          "blockNumber": 10536430,
+          "transactionHash": "f957c12cfbe0b81cf1598a74e5a304b41403a04f0189650e8a52722ace616dc5"
+        },
+        "executed": {
+          "blockNumber": 10536546,
+          "transactionHash": "2032796920965d59aba024f77d4af8d5886c0b495e5794640973545f0b223b4a"
+        },
+        "postExecution": {
+          "members": {
+            "voterA": {
+              "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "100"
+            },
+            "voterB": {
+              "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "100"
+            },
+            "voterC": {
+              "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "100"
+            }
+          },
+          "memberCount": 3,
+          "totalActiveReputation": "300"
+        }
+      },
+      "descriptionHash": "0x7add1a6ca8aaa291c44cb6e1adba94c3e344202a49ff0a50564d557c28fee49e",
+      "proposalId": "99491819197843310350441332683670700630451918718995327786362415253155581079780",
+      "operationId": "0xc366af9154a9fc3b0b8b68d0bc6ff49178697461ad404a17f674b7e3dd3731de",
+      "snapshotBlock": 10536394,
+      "deadlineBlock": 10536414,
+      "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+      "queueEta": 1774661772,
+      "finalState": "Executed",
+      "finalVotes": {
+        "againstVotes": "0",
+        "forVotes": "360000000000000000000000",
+        "abstainVotes": "0"
+      }
+    },
+    "initialSnapshot": {
+      "treasury": {
+        "liquidWeth": "3000000000000000000",
+        "suppliedWeth": "0",
+        "totalManagedWeth": "3000000000000000000",
+        "navUsd": "5971380000000000000000",
+        "riskPolicy": {
+          "minLiquidReserveBps": 3000,
+          "maxSingleGrantBps": 2000,
+          "stalePriceThreshold": 3600
+        }
+      },
+      "voters": {
+        "voterA": {
+          "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+          "tokenBalance": "200000000000000000000000",
+          "currentVotes": "200000000000000000000000",
+          "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+          "hybridVotes": "253333333333333333333333",
+          "member": {
+            "isRegistered": true,
+            "isActive": true,
+            "currentReputation": "100"
+          }
+        },
+        "voterB": {
+          "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+          "tokenBalance": "200000000000000000000000",
+          "currentVotes": "200000000000000000000000",
+          "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+          "hybridVotes": "253333333333333333333333",
+          "member": {
+            "isRegistered": true,
+            "isActive": true,
+            "currentReputation": "100"
+          }
+        },
+        "voterC": {
+          "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+          "tokenBalance": "200000000000000000000000",
+          "currentVotes": "200000000000000000000000",
+          "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+          "hybridVotes": "253333333333333333333333",
+          "member": {
+            "isRegistered": true,
+            "isActive": true,
+            "currentReputation": "100"
+          }
+        }
+      },
+      "projectRecipientWeth": "100000000000000000",
+      "blockNumber": 10536546,
+      "chainTimestamp": 1774663068,
+      "memberCount": 3,
+      "totalActiveReputation": "300",
+      "initialMemberReputation": "100",
+      "tokenUnit": "1000000000000000000"
+    }
+  },
+  "proposals": {
+    "proposal1_approve_project": {
+      "title": "Proposal 1",
+      "description": "Proposal 1: Approve Smart Recycling Kiosk project",
+      "transactions": {
+        "submitFundingProposal": null,
+        "linkGovernorProposal": "2129b1f271e98cb16b330e38263c181fa0ca5fe9962d3986f17a72cc4c25d142",
+        "propose": "3a32ad0a739549aebc28b9e9c3a2a8dd27a19fcf90fadca91aba963534f1a26c",
+        "votes": {
+          "voterA": "32a86095f0f161d59fd3ad88967deeffd2d4277535e9b13ff5c43978f83ee5b3",
+          "voterB": "b2d53d3c54e2bc2cbeed72fa5f2b5bb1dd5ba9a754e5274899b8daf165852d77",
+          "voterC": "215d8a6c6338602ea4204f4a1d5c2a924c99414686bd967994bc3e7af0dabe80"
+        },
+        "queue": "89fbfe08321beeeb1525adfecef9f3658a7b3367eb31b0bd65392ccc025439b5",
+        "execute": "08764c1b8ad471014c86ad77411052cbcd26356056a1e54690a5a3e782bb7192",
+        "settleFundingVoteParticipation": "1e7cd3792b69e7be6785e3d4f2c56c99c07d16428379b1ba901cd9b7eb1dd230"
+      },
+      "snapshots": {
+        "proposalCreated": {
+          "blockNumber": 10536574,
+          "transactionHash": "3a32ad0a739549aebc28b9e9c3a2a8dd27a19fcf90fadca91aba963534f1a26c"
+        },
+        "queued": {
+          "blockNumber": 10536597,
+          "transactionHash": "89fbfe08321beeeb1525adfecef9f3658a7b3367eb31b0bd65392ccc025439b5"
+        },
+        "executed": {
+          "blockNumber": 10536608,
+          "transactionHash": "08764c1b8ad471014c86ad77411052cbcd26356056a1e54690a5a3e782bb7192"
+        },
+        "postExecution": {
+          "treasury": {
+            "liquidWeth": "3000000000000000000",
+            "suppliedWeth": "0",
+            "totalManagedWeth": "3000000000000000000",
+            "navUsd": "5975470130250000000000",
+            "riskPolicy": {
+              "minLiquidReserveBps": 3000,
+              "maxSingleGrantBps": 2000,
+              "stalePriceThreshold": 3600
+            }
+          },
+          "fundingProposal": {
+            "proposalId": "1",
+            "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "title": "Smart Recycling Kiosk Pilot",
+            "metadataURI": "ipfs://campus-innovation-fund/sepolia/proposals/smart-recycling-kiosk-v2",
+            "requestedFundingWeth": "200000000000000000",
+            "milestoneCount": 2,
+            "status": "Approved",
+            "governorProposalId": "55522379004979784243154073825652185598607396307460019166722436029771493969218",
+            "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002"
+          },
+          "fundingProject": {
+            "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+            "sourceProposalId": "1",
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "approvedBudgetWeth": "200000000000000000",
+            "releasedWeth": "0",
+            "nextClaimableMilestone": 0,
+            "status": "Active"
+          },
+          "treasuryProject": {
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "maxBudgetWeth": "200000000000000000",
+            "releasedWeth": "0",
+            "milestoneCount": 2,
+            "milestonesReleased": 0,
+            "active": true
+          },
+          "milestone0": {
+            "index": 0,
+            "description": "Install kiosk hardware and telemetry on campus",
+            "amountWeth": "100000000000000000",
+            "evidenceURI": "",
+            "state": "OpenForClaim",
+            "claimGovernorProposalId": "0"
+          },
+          "milestone1": {
+            "index": 1,
+            "description": "Publish pilot impact report and expansion plan",
+            "amountWeth": "100000000000000000",
+            "evidenceURI": "",
+            "state": "Locked",
+            "claimGovernorProposalId": "0"
+          },
+          "projectRecipientWeth": "100000000000000000",
+          "participants": {
+            "voterA": {
+              "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "hybridVotes": "253333333333333333333333",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "102"
+              }
+            },
+            "voterB": {
+              "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "hybridVotes": "253333333333333333333333",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "102"
+              }
+            },
+            "voterC": {
+              "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "hybridVotes": "253333333333333333333333",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "102"
+              }
+            }
+          }
+        },
+        "currentVotes": {
+          "voterA": {
+            "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "hybridVotes": "253333333333333333333333",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "102"
+            }
+          },
+          "voterB": {
+            "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+            "hybridVotes": "253333333333333333333333",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "102"
+            }
+          },
+          "voterC": {
+            "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+            "hybridVotes": "253333333333333333333333",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "102"
+            }
+          }
+        }
+      },
+      "workflow": {
+        "fundingProposalId": "1",
+        "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+        "settledVoters": [
+          "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+          "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+          "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+        ],
+        "governorProposalId": "55522379004979784243154073825652185598607396307460019166722436029771493969218"
+      },
+      "descriptionHash": "0x50c7c64621654e18f10bb7f26f00e0ed9d51e882030c0c595cb931f5bbd8c910",
+      "proposalId": "55522379004979784243154073825652185598607396307460019166722436029771493969218",
+      "operationId": "0x3eed536fab3e6d22f8f1b835ee7a419c27703db2088bc0596840226ab4631262",
+      "snapshotBlock": 10536575,
+      "deadlineBlock": 10536595,
+      "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+      "queueEta": 1774663860,
+      "finalState": "Executed",
+      "finalVotes": {
+        "againstVotes": "0",
+        "forVotes": "759999999999999999999999",
+        "abstainVotes": "0"
+      }
+    },
+    "proposal2_deposit_idle_funds": {
+      "title": "Proposal 2",
+      "description": "Proposal 2: Deposit 0.6 WETH into Aave",
+      "transactions": {
+        "propose": "b3ca4241c63e65feeb7a669449503bce2fbb5ba26497745ebe001af0ab77a556",
+        "votes": {
+          "voterA": "7b5b4af23e376eb18175d3323b51409436e1413b45dedaf1c52c0ec650f97017",
+          "voterB": "7df4bf607195baf7ddc01ac2f95d2485027917e13b225ea55e6fb0d2c1aeb1db",
+          "voterC": "0c2b1f5d82885dceeef4257709149cf08b8bb7292d32fa5d2c5d5e4f6d1c85c7"
+        },
+        "queue": "a04358d456415039c819d490b1562926fa3e6b91261a15e816ee32d415955d2a",
+        "execute": "70934937cdd45714b801003296e5fbb0fa136533197dee13bb051d85f357566d"
+      },
+      "snapshots": {
+        "proposalCreated": {
+          "blockNumber": 10536610,
+          "transactionHash": "b3ca4241c63e65feeb7a669449503bce2fbb5ba26497745ebe001af0ab77a556"
+        },
+        "queued": {
+          "blockNumber": 10536633,
+          "transactionHash": "a04358d456415039c819d490b1562926fa3e6b91261a15e816ee32d415955d2a"
+        },
+        "executed": {
+          "blockNumber": 10536644,
+          "transactionHash": "70934937cdd45714b801003296e5fbb0fa136533197dee13bb051d85f357566d"
+        },
+        "postExecution": {
+          "treasury": {
+            "liquidWeth": "2400000000000000000",
+            "suppliedWeth": "600000000000000000",
+            "totalManagedWeth": "3000000000000000000",
+            "navUsd": "5975470130250000000000",
+            "riskPolicy": {
+              "minLiquidReserveBps": 3000,
+              "maxSingleGrantBps": 2000,
+              "stalePriceThreshold": 3600
+            }
+          },
+          "fundingProposal": {
+            "proposalId": "1",
+            "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "title": "Smart Recycling Kiosk Pilot",
+            "metadataURI": "ipfs://campus-innovation-fund/sepolia/proposals/smart-recycling-kiosk-v2",
+            "requestedFundingWeth": "200000000000000000",
+            "milestoneCount": 2,
+            "status": "Approved",
+            "governorProposalId": "55522379004979784243154073825652185598607396307460019166722436029771493969218",
+            "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002"
+          },
+          "fundingProject": {
+            "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+            "sourceProposalId": "1",
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "approvedBudgetWeth": "200000000000000000",
+            "releasedWeth": "0",
+            "nextClaimableMilestone": 0,
+            "status": "Active"
+          },
+          "treasuryProject": {
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "maxBudgetWeth": "200000000000000000",
+            "releasedWeth": "0",
+            "milestoneCount": 2,
+            "milestonesReleased": 0,
+            "active": true
+          },
+          "milestone0": {
+            "index": 0,
+            "description": "Install kiosk hardware and telemetry on campus",
+            "amountWeth": "100000000000000000",
+            "evidenceURI": "",
+            "state": "OpenForClaim",
+            "claimGovernorProposalId": "0"
+          },
+          "milestone1": {
+            "index": 1,
+            "description": "Publish pilot impact report and expansion plan",
+            "amountWeth": "100000000000000000",
+            "evidenceURI": "",
+            "state": "Locked",
+            "claimGovernorProposalId": "0"
+          },
+          "projectRecipientWeth": "100000000000000000",
+          "participants": {
+            "voterA": {
+              "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "hybridVotes": "253333333333333333333333",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "102"
+              }
+            },
+            "voterB": {
+              "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "hybridVotes": "253333333333333333333333",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "102"
+              }
+            },
+            "voterC": {
+              "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "hybridVotes": "253333333333333333333333",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "102"
+              }
+            }
+          }
+        },
+        "currentVotes": {
+          "voterA": {
+            "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "hybridVotes": "253333333333333333333333",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "102"
+            }
+          },
+          "voterB": {
+            "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+            "hybridVotes": "253333333333333333333333",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "102"
+            }
+          },
+          "voterC": {
+            "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+            "hybridVotes": "253333333333333333333333",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "102"
+            }
+          }
+        }
+      },
+      "workflow": {
+        "treasuryAction": "depositIdleFunds",
+        "amountWeth": "600000000000000000",
+        "governorProposalId": "21097311793780875520220966102813492745851725950080990582918625528967233070817"
+      },
+      "descriptionHash": "0x03f98c59fdb37a99bae432f29927f83bdcdc5da4aaa593676de777c067003d07",
+      "proposalId": "21097311793780875520220966102813492745851725950080990582918625528967233070817",
+      "operationId": "0xddc4b4842a7658d1e9b5da6daabb5c658891f56560bc850a0818b72554947851",
+      "snapshotBlock": 10536611,
+      "deadlineBlock": 10536631,
+      "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+      "queueEta": 1774664304,
+      "finalState": "Executed",
+      "finalVotes": {
+        "againstVotes": "0",
+        "forVotes": "759999999999999999999999",
+        "abstainVotes": "0"
+      }
+    },
+    "proposal3_release_milestone": {
+      "title": "Proposal 3",
+      "description": "Proposal 3: Withdraw 0.1 WETH and release milestone 0",
+      "transactions": {
+        "submitMilestoneClaim": "6149ea24c0c40d6ca6bad02a3876397b6f38d1f58cb91775d87bb6ef0256470a",
+        "propose": "ca194de626d1b661a5c1362affa111bcb9ddb6bcee54f62addd86b2b5941ce7a",
+        "linkMilestoneGovernorProposal": "5117dd10ecbddec20dc3a34850458c61e49f25df212bc98967962d03ee456681",
+        "votes": {
+          "voterA": "5d8c912e6bb223a4d17c903ae0d6fbaa0c13da3a581915218ccd2ab48f2e8e53",
+          "voterB": "5d09a80e728c77b504382a87c361f82e21982ea207821aa88bd12da029b6d280",
+          "voterC": "611debd8f613481b0a6709609a6110a7f9f1ab7a4052feff1e6c275df2c86c6e"
+        },
+        "queue": "29488341954c90d94b5d7212a4f5ac1ffc6b5e366b5c493d184f5b3406f8d7d8",
+        "execute": "16baf97b77f2adedb6938b47cd1d292e103bd5d2cd601c1bc3d1f4e462be17f4",
+        "settleMilestoneVoteParticipation": "a20a297bbd441d44f8705a5a5b7dd9569d93e7d7359e942c52d18a6d5e0de91d"
+      },
+      "snapshots": {
+        "proposalCreated": {
+          "blockNumber": 10536647,
+          "transactionHash": "ca194de626d1b661a5c1362affa111bcb9ddb6bcee54f62addd86b2b5941ce7a"
+        },
+        "queued": {
+          "blockNumber": 10536670,
+          "transactionHash": "29488341954c90d94b5d7212a4f5ac1ffc6b5e366b5c493d184f5b3406f8d7d8"
+        },
+        "executed": {
+          "blockNumber": 10536681,
+          "transactionHash": "16baf97b77f2adedb6938b47cd1d292e103bd5d2cd601c1bc3d1f4e462be17f4"
+        },
+        "postExecution": {
+          "treasury": {
+            "liquidWeth": "2400000000000000000",
+            "suppliedWeth": "500000000000000000",
+            "totalManagedWeth": "2900000000000000000",
+            "navUsd": "5776287792575000000000",
+            "riskPolicy": {
+              "minLiquidReserveBps": 3000,
+              "maxSingleGrantBps": 2000,
+              "stalePriceThreshold": 3600
+            }
+          },
+          "fundingProposal": {
+            "proposalId": "1",
+            "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "title": "Smart Recycling Kiosk Pilot",
+            "metadataURI": "ipfs://campus-innovation-fund/sepolia/proposals/smart-recycling-kiosk-v2",
+            "requestedFundingWeth": "200000000000000000",
+            "milestoneCount": 2,
+            "status": "Approved",
+            "governorProposalId": "55522379004979784243154073825652185598607396307460019166722436029771493969218",
+            "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002"
+          },
+          "fundingProject": {
+            "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+            "sourceProposalId": "1",
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "approvedBudgetWeth": "200000000000000000",
+            "releasedWeth": "100000000000000000",
+            "nextClaimableMilestone": 1,
+            "status": "Active"
+          },
+          "treasuryProject": {
+            "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+            "maxBudgetWeth": "200000000000000000",
+            "releasedWeth": "100000000000000000",
+            "milestoneCount": 2,
+            "milestonesReleased": 1,
+            "active": true
+          },
+          "milestone0": {
+            "index": 0,
+            "description": "Install kiosk hardware and telemetry on campus",
+            "amountWeth": "100000000000000000",
+            "evidenceURI": "ipfs://campus-innovation-fund/sepolia/evidence/smart-recycling-kiosk/milestone-0",
+            "state": "Released",
+            "claimGovernorProposalId": "111399561018444129992237408883692073814110890150110607660428901138111338772838"
+          },
+          "milestone1": {
+            "index": 1,
+            "description": "Publish pilot impact report and expansion plan",
+            "amountWeth": "100000000000000000",
+            "evidenceURI": "",
+            "state": "OpenForClaim",
+            "claimGovernorProposalId": "0"
+          },
+          "projectRecipientWeth": "200000000000000000",
+          "participants": {
+            "voterA": {
+              "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+              "hybridVotes": "256708860759493670886075",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "108"
+              }
+            },
+            "voterB": {
+              "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+              "hybridVotes": "251645569620253164556962",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "104"
+              }
+            },
+            "voterC": {
+              "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "tokenBalance": "200000000000000000000000",
+              "currentVotes": "200000000000000000000000",
+              "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+              "hybridVotes": "251645569620253164556962",
+              "member": {
+                "isRegistered": true,
+                "isActive": true,
+                "currentReputation": "104"
+              }
+            }
+          }
+        },
+        "currentVotes": {
+          "voterA": {
+            "address": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+            "hybridVotes": "256708860759493670886075",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "108"
+            }
+          },
+          "voterB": {
+            "address": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+            "hybridVotes": "251645569620253164556962",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "104"
+            }
+          },
+          "voterC": {
+            "address": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+            "tokenBalance": "200000000000000000000000",
+            "currentVotes": "200000000000000000000000",
+            "delegate": "0xCfE3BCAba47C85F59d6127d289984408e8F0A716",
+            "hybridVotes": "251645569620253164556962",
+            "member": {
+              "isRegistered": true,
+              "isActive": true,
+              "currentReputation": "104"
+            }
+          }
+        }
+      },
+      "workflow": {
+        "fundingProposalId": "1",
+        "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+        "milestoneIndex": 0,
+        "evidenceURI": "ipfs://campus-innovation-fund/sepolia/evidence/smart-recycling-kiosk/milestone-0",
+        "settledVoters": [
+          "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+          "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+          "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+        ],
+        "governorProposalId": "111399561018444129992237408883692073814110890150110607660428901138111338772838"
+      },
+      "descriptionHash": "0xbebddd25b57a71b73af408db52d58cddce3622c7786814d895b5b2b464168400",
+      "proposalId": "111399561018444129992237408883692073814110890150110607660428901138111338772838",
+      "operationId": "0x057f08c3e08e15fc3051471b4a042bba7a513423a7eb96f678bdd312f5829b7f",
+      "snapshotBlock": 10536648,
+      "deadlineBlock": 10536668,
+      "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+      "queueEta": 1774664772,
+      "finalState": "Executed",
+      "finalVotes": {
+        "againstVotes": "0",
+        "forVotes": "759999999999999999999999",
+        "abstainVotes": "0"
+      }
+    }
+  },
+  "etherscanLinks": {
+    "addresses": {
+      "CampusInnovationFundToken": "https://sepolia.etherscan.io/address/0xCEd46b584d1adC32144fb53B30571bfc3E26Ac0A",
+      "ReputationRegistry": "https://sepolia.etherscan.io/address/0xCdcE19D2E9bFDec7A47FEcD77Fb33E10d2D91aa0",
+      "HybridVotesAdapter": "https://sepolia.etherscan.io/address/0xB7eA2f70AafB10155b6182f4CFBD5DB7e40B6750",
+      "TimelockController": "https://sepolia.etherscan.io/address/0x24bee92d9a67D9D242266B7A771e27f9C783B706",
+      "InnovationGovernor": "https://sepolia.etherscan.io/address/0xE520cd271c41aC8EEE57EFdF12D1cC8229113451",
+      "TreasuryOracle": "https://sepolia.etherscan.io/address/0x8Cb05908b16057ce83BF7BE906b363BE0f94D1aA",
+      "FundingRegistry": "https://sepolia.etherscan.io/address/0x02D01f71a5A33246453673E4d5C8a1A4C43c3508",
+      "AaveWethAdapter": "https://sepolia.etherscan.io/address/0x2351A29BBF20Db7cF1266A0AC0AC2dBb25cdE6F8",
+      "InnovationTreasury": "https://sepolia.etherscan.io/address/0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6",
+      "WETH": "https://sepolia.etherscan.io/address/0xC558DBdd856501FCd9aaF1E62eae57A9F0629a3c",
+      "ChainlinkEthUsdFeed": "https://sepolia.etherscan.io/address/0x694AA1769357215DE4FAC081bf1f309aDC325306",
+      "AavePool": "https://sepolia.etherscan.io/address/0x6Ae43d3271ff6888e7Fc43Fd7321a503ff738951",
+      "AaveAWeth": "https://sepolia.etherscan.io/address/0x5b071b590a59395fE4025A0Ccc1FcC931AAc1830"
+    },
+    "transactions": {
+      "deployToken": "https://sepolia.etherscan.io/tx/35f5385fd5e3fa1adea1a379a7df0ab5183913be631fd577e83dbb55e9c0026d",
+      "deployTimelock": "https://sepolia.etherscan.io/tx/b40bd4348f75f32028e78e71ff900d01dce75a99477bd973276161985f142c73",
+      "deployReputationRegistry": "https://sepolia.etherscan.io/tx/d26106894b97c1a8c14d83019de977082bbcbe4d2336b16cf71fe99d1bf469e1",
+      "deployHybridVotesAdapter": "https://sepolia.etherscan.io/tx/c3ac56b71368a447acd54472851e491ec3fdf9424ef1d681e0a83bde90e0435c",
+      "deployGovernor": "https://sepolia.etherscan.io/tx/4ccdefe3360aea02b45b4db814fe55cd02175a2015887a059e0bcb6d56b41997",
+      "mintVoterA": "https://sepolia.etherscan.io/tx/2c8326b0372f43bda2648fccfaf362073818bb1cb5beb62b22a7bdfb2832a32b",
+      "mintVoterB": "https://sepolia.etherscan.io/tx/301581c2762def44fe5877e933602d853e69c47aee732409cbc65c422c348854",
+      "mintVoterC": "https://sepolia.etherscan.io/tx/3210288a8e3b5a169acae3bc34023d55dad2dc31cdf92da2e5615b2afd2e6235",
+      "mintGovernanceReserve": "https://sepolia.etherscan.io/tx/4e69b8e6defdc6ce2a47ca8913b666df8769000d2d85eb649b8e329de89bea00",
+      "grantProposerRole": "https://sepolia.etherscan.io/tx/8dbbdb4526c8f6890209c2fb92d37ab1d38538f5b931a5a8eb6fa82651ee6c6e",
+      "grantCancellerRole": "https://sepolia.etherscan.io/tx/ae830e8b16f2ce90974e760ee28351bb299a07e0fc7f02d6c090e6dd6355db34",
+      "renounceAdminRole": "https://sepolia.etherscan.io/tx/961149b1c2bf3911d95e6dc510e4ceaf4b6e62b8730529930679e3a5fce0ea33",
+      "renounceTokenOwnership": "https://sepolia.etherscan.io/tx/01b63d56eae415a5b6098d27f9531e885612ffdda223e3c911955c69249983cb",
+      "deployTreasuryOracle": "https://sepolia.etherscan.io/tx/400c4a4843dcf7de2433ad679ed094e784aa195f51cfe196f79a747483e288bb",
+      "deployFundingRegistry": "https://sepolia.etherscan.io/tx/9b76292ea12dd4cebae6864e03257183eab31da61a9f81aebf27b238bd99f93a",
+      "deployAaveWethAdapter": "https://sepolia.etherscan.io/tx/27b5b4350d3270c1f11dc5d4d731e5bb5b27898f95972ee30495bdd8521cfc0d",
+      "deployInnovationTreasury": "https://sepolia.etherscan.io/tx/251654e6d1eb51ad745b88307dfd46013efd47735a9c184fb2d9152ef83746f1"
+    }
+  }
+}

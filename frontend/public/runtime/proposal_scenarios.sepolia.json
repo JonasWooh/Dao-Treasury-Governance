@@ -1,6 +1,140 @@
 {
-  "configured": false,
-  "project": null,
-  "proposals": [],
-  "note": "Authoritative Sepolia proposal scenarios have not been exported into the frontend runtime bundle yet."
+  "project": {
+    "name": "Smart Recycling Kiosk",
+    "projectKey": "SMART_RECYCLING_KIOSK",
+    "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+    "sourceProposalId": "1",
+    "proposer": "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+    "recipient": "0x219d5a2a550a3e8fCa237E5E30F16d5052A5655D",
+    "maxBudgetWeth": "200000000000000000",
+    "milestoneCount": 2,
+    "milestonePayoutsWeth": {
+      "milestone0": "100000000000000000",
+      "milestone1": "100000000000000000"
+    }
+  },
+  "proposals": [
+    {
+      "slug": "proposal1_approve_project",
+      "title": "Proposal 1",
+      "description": "Proposal 1: Approve Smart Recycling Kiosk project",
+      "targets": [
+        "0x02D01f71a5A33246453673E4d5C8a1A4C43c3508",
+        "0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6"
+      ],
+      "values": [
+        "0",
+        "0"
+      ],
+      "calldatas": [
+        "0x5e2b9e7d00000000000000000000000000000000000000000000000000000000000000018f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+        "0x5658fff28f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002000000000000000000000000219d5a2a550a3e8fca237e5e30f16d5052a5655d00000000000000000000000000000000000000000000000002c68af0bb1400000000000000000000000000000000000000000000000000000000000000000002"
+      ],
+      "descriptionHash": "0x50c7c64621654e18f10bb7f26f00e0ed9d51e882030c0c595cb931f5bbd8c910",
+      "proposalId": "55522379004979784243154073825652185598607396307460019166722436029771493969218",
+      "operationId": "0x3eed536fab3e6d22f8f1b835ee7a419c27703db2088bc0596840226ab4631262",
+      "workflow": {
+        "fundingProposalId": "1",
+        "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+        "settledVoters": [
+          "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+          "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+          "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+        ]
+      },
+      "expectedOutcome": {
+        "fundingProposalStatus": "Approved",
+        "projectStatus": "Active",
+        "projectReleasedWeth": "0",
+        "nextClaimableMilestone": 0,
+        "treasuryLiquidWeth": "3000000000000000000",
+        "treasurySuppliedWeth": "0"
+      }
+    },
+    {
+      "slug": "proposal2_deposit_idle_funds",
+      "title": "Proposal 2",
+      "description": "Proposal 2: Deposit 0.6 WETH into Aave",
+      "targets": [
+        "0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6"
+      ],
+      "values": [
+        "0"
+      ],
+      "calldatas": [
+        "0x3c533fa70000000000000000000000000000000000000000000000000853a0d2313c0000"
+      ],
+      "descriptionHash": "0x03f98c59fdb37a99bae432f29927f83bdcdc5da4aaa593676de777c067003d07",
+      "proposalId": "21097311793780875520220966102813492745851725950080990582918625528967233070817",
+      "operationId": "0xddc4b4842a7658d1e9b5da6daabb5c658891f56560bc850a0818b72554947851",
+      "workflow": {
+        "treasuryAction": "depositIdleFunds",
+        "amountWeth": "600000000000000000"
+      },
+      "expectedOutcome": {
+        "treasuryLiquidWeth": "2400000000000000000",
+        "treasurySuppliedWeth": "600000000000000000",
+        "treasuryTotalManagedWeth": "3000000000000000000"
+      }
+    },
+    {
+      "slug": "proposal3_release_milestone",
+      "title": "Proposal 3",
+      "description": "Proposal 3: Withdraw 0.1 WETH and release milestone 0",
+      "targets": [
+        "0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6",
+        "0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6",
+        "0x02D01f71a5A33246453673E4d5C8a1A4C43c3508"
+      ],
+      "values": [
+        "0",
+        "0",
+        "0"
+      ],
+      "calldatas": [
+        "0x64216031000000000000000000000000000000000000000000000000016345785d8a0000",
+        "0x96dc28418f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e77170020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000016345785d8a0000",
+        "0x5574945600000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "descriptionHash": "0xbebddd25b57a71b73af408db52d58cddce3622c7786814d895b5b2b464168400",
+      "proposalId": "111399561018444129992237408883692073814110890150110607660428901138111338772838",
+      "operationId": "0x057f08c3e08e15fc3051471b4a042bba7a513423a7eb96f678bdd312f5829b7f",
+      "workflow": {
+        "fundingProposalId": "1",
+        "projectId": "0x8f648b169ca5ff7384f0ef53d4dbf787d59183e01f4b9170598c0902e7717002",
+        "milestoneIndex": 0,
+        "evidenceURI": "ipfs://campus-innovation-fund/sepolia/evidence/smart-recycling-kiosk/milestone-0",
+        "settledVoters": [
+          "0x9F6f568626a1254111Bf300dB87bED0DEcEdBA4B",
+          "0x9460ABA95c0a699D28f7Db1709095431C496dC04",
+          "0xCfE3BCAba47C85F59d6127d289984408e8F0A716"
+        ]
+      },
+      "expectedOutcome": {
+        "projectReleasedWeth": "100000000000000000",
+        "projectNextClaimableMilestone": 1,
+        "projectStatus": "Active",
+        "milestone0State": "Released",
+        "treasuryLiquidWeth": "2400000000000000000",
+        "treasurySuppliedWeth": "500000000000000000",
+        "treasuryTotalManagedWeth": "2900000000000000000",
+        "proposerMilestoneReward": "4"
+      }
+    }
+  ],
+  "network": {
+    "name": "sepolia",
+    "chainId": 11155111
+  },
+  "contracts": {
+    "CampusInnovationFundToken": "0xCEd46b584d1adC32144fb53B30571bfc3E26Ac0A",
+    "ReputationRegistry": "0xCdcE19D2E9bFDec7A47FEcD77Fb33E10d2D91aa0",
+    "HybridVotesAdapter": "0xB7eA2f70AafB10155b6182f4CFBD5DB7e40B6750",
+    "TimelockController": "0x24bee92d9a67D9D242266B7A771e27f9C783B706",
+    "InnovationGovernor": "0xE520cd271c41aC8EEE57EFdF12D1cC8229113451",
+    "TreasuryOracle": "0x8Cb05908b16057ce83BF7BE906b363BE0f94D1aA",
+    "FundingRegistry": "0x02D01f71a5A33246453673E4d5C8a1A4C43c3508",
+    "AaveWethAdapter": "0x2351A29BBF20Db7cF1266A0AC0AC2dBb25cdE6F8",
+    "InnovationTreasury": "0x3f3C8D1C6CE2ff332C75bC56fB059B62059d39d6"
+  }
 }
